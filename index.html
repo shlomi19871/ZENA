@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>זינה | בית קפה</title>
+<meta name="description" content="בית קפה זינה: מזמינים מהשולחן, לאיסוף או למשלוח. תפריט חזותי בשפת סימנים.">
+<meta name="theme-color" content="#0e0a09">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0a09;--bg2:#17110f;--fg:#f6ece6;--mut:#b4a299;--acc:#f4a7c6;--line:rgba(255,255,255,.14);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 Rubik,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+em{font-style:normal;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85em 1.5em;border-radius:99px;border:1px solid var(--line);font:500 .95rem Rubik,system-ui,sans-serif;cursor:pointer;background:none;color:var(--fg);transition:.25s}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.p{background:var(--acc);color:#1a0d13;border-color:var(--acc)}
+.btn.p:hover{background:#fff;border-color:#fff;color:#1a0d13}
+.k{color:var(--acc);font-size:.85rem;letter-spacing:.14em}
+h1{font-size:clamp(3.4rem,13vw,9.5rem);line-height:.95;font-weight:900;letter-spacing:-.02em;margin:.15em 0 .25em}
+h2{font-size:clamp(2rem,5.5vw,4.2rem);line-height:1.08;font-weight:900;margin:.2em 0 .5em}
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(10px + env(safe-area-inset-top)) clamp(16px,4vw,48px) 10px;background:rgba(14,10,9,.55);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900}.logo img{height:34px;width:auto}
+.nav nav{display:flex;gap:28px;font-size:.92rem;color:var(--mut)}.nav nav a:hover{color:var(--fg)}
+.act{display:flex;gap:8px;align-items:center}.act .btn{padding:.55em 1.1em;font-size:.85rem}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:radial-gradient(120% 90% at 70% 20%,#4a2433,#0e0a09 70%)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 2%,rgba(14,10,9,.3) 45%,rgba(14,10,9,.55))}
+.hc{position:relative;z-index:2;padding:0 clamp(20px,6vw,80px) clamp(48px,9vh,96px);max-width:900px}
+.lead{color:#e6d6cd;max-width:34em;font-size:clamp(1rem,2vw,1.25rem)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.mq{direction:ltr;overflow:hidden;border-block:1px solid var(--line);padding:18px 0}
+.tr{display:flex;width:max-content;animation:m 30s linear infinite}
+.tr span{padding-inline-end:56px;font-size:clamp(1.6rem,4vw,3rem);font-weight:900;color:transparent;-webkit-text-stroke:1px var(--mut);white-space:nowrap}
+@keyframes m{to{transform:translateX(-50%)}}
+.sec{padding:clamp(72px,12vw,150px) clamp(20px,6vw,80px);max-width:1300px;margin:auto}
+.intro h2{font-size:clamp(1.6rem,3.6vw,2.8rem);font-weight:500;line-height:1.35}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:40px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden;padding-bottom:20px}
+.ph{aspect-ratio:4/5;background:linear-gradient(160deg,#3a1d2b,#17110f);margin-bottom:18px}
+.ph img,.ph video{width:100%;height:100%;object-fit:cover;display:block}
+.card small{color:var(--acc);padding:0 20px;display:block}.card h3{padding:0 20px;font-size:1.5rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:36px}
+.steps div{border-top:1px solid var(--line);padding-top:18px}
+.steps b{display:block;font-size:3rem;font-weight:900;color:var(--acc);line-height:1.2}.steps h3{font-size:1.4rem}.steps p{color:var(--mut)}
+.end{text-align:center;background:radial-gradient(70% 60% at 50% 0,#3d1e2c,transparent);max-width:none}
+.end p{color:var(--mut)}.links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+footer{padding:36px clamp(20px,6vw,80px) calc(36px + env(safe-area-inset-bottom));color:var(--mut);font-size:.85rem;display:flex;justify-content:center;flex-wrap:wrap;gap:24px;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.hc{text-align:center;margin-inline:auto}
+.hc .row{justify-content:center}.hc .lead{margin-inline:auto}
+.tt{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.2em;font-size:clamp(3rem,10vw,8rem);margin:.1em 0 .2em}
+.tt img{height:1.05em;width:auto}.tt h1{font-size:1em;margin:0}
+.brand{display:flex;align-items:center;gap:14px}.soc{display:flex;gap:6px}
+.soc a,.so{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);color:var(--fg);transition:.25s}
+.soc a:hover,.so:hover{border-color:var(--acc);color:var(--acc)}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.about{text-align:center;max-width:860px}
+.about p{font-size:clamp(1.1rem,2.2vw,1.45rem);line-height:1.75;margin-bottom:1em}.about p:first-of-type{font-weight:500}
+a.card{display:block}.card .h{padding:0 20px;color:var(--mut);font-size:.9rem}
+.mp{position:fixed;inset:0;z-index:100;background:var(--bg);overflow:auto;padding:calc(12px + env(safe-area-inset-top)) clamp(16px,5vw,64px) 110px}
+.mp[hidden]{display:none}
+.mh{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0 4px;margin-bottom:12px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.mh h2{font-size:clamp(1.6rem,4vw,2.6rem);margin:0}
+.it{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px;max-width:900px;margin-inline:auto}
+.it h3{grid-column:1/-1;font-size:1.5rem}
+.it .ph{aspect-ratio:1;margin:0;border-radius:16px;overflow:hidden}.it video{background:#000;object-fit:contain}
+.it .w{grid-column:1/-1;max-width:440px;width:100%;justify-self:center}
+.mp .links{margin-top:12px}
+.map{display:block;width:min(100%,280px);aspect-ratio:1;border:0;border-radius:20px;margin:36px auto 0}
+.waze{background:#33ccff;border-color:#33ccff;color:#06202b;gap:10px}.waze:hover{background:#fff;border-color:#fff;color:#06202b}
+.sb{gap:8px}
+body{text-align:center}
+[hidden]{display:none!important}
+.qty{display:flex;align-items:center;justify-content:center;gap:14px}.it .qty{grid-column:1/-1}.qty b{min-width:1.5em;font-size:1.2rem}
+.qb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--fg);font-size:1.3rem;line-height:1;cursor:pointer}.qb:hover{border-color:var(--acc);color:var(--acc)}
+.qty .btn{padding:.6em 1.4em;font-size:.9rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px}
+.chip{padding:.5em 1.2em;border-radius:99px;border:1px solid var(--line);font-size:.92rem;color:var(--mut)}.chip.on{background:var(--acc);border-color:var(--acc);color:#1a0d13}
+.cb{position:fixed;inset:auto 0 calc(16px + env(safe-area-inset-bottom));z-index:110;margin-inline:auto;width:max-content;max-width:calc(100% - 32px);display:flex;align-items:center;gap:14px;padding:8px 8px 8px 20px;border-radius:99px;background:var(--bg2);border:1px solid var(--acc);box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.om{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.72);backdrop-filter:blur(6px);display:grid;place-items:center;padding:16px;overflow:auto}
+.ob{position:relative;width:min(100%,520px);max-height:calc(100svh - 32px);overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:28px 22px;display:flex;flex-direction:column;gap:12px}
+.ob h2{font-size:1.8rem;margin:0 0 4px}
+.x{position:absolute;top:12px;inset-inline-start:14px;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px}
+.seg label{cursor:pointer;position:relative}.seg input{position:absolute;opacity:0;pointer-events:none}.seg span{display:block;padding:.6em;border-radius:99px;color:var(--mut)}.seg input:checked+span{background:var(--acc);color:#1a0d13;font-weight:500}
+.ob input:not([type=radio]),.ob textarea{width:100%;padding:.85em 1em;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit;text-align:start}
+.ob input:focus,.ob textarea:focus{outline:none;border-color:var(--acc)}
+.ol{max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:6px 12px;text-align:start}
+.ol h4{color:var(--acc);font-weight:500;margin:10px 0 4px}
+.or{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.or .qb{width:32px;height:32px;font-size:1.1rem}.or .qty .btn{padding:.4em 1em;font-size:.8rem}
+.tl{font-size:1.3rem}.tl b{color:var(--acc)}
+.note{color:var(--mut);font-size:.82rem}.er{color:#ff8a8a;min-height:1.4em;font-size:.9rem}
+@media(max-width:860px){.nav nav{display:none}}
+@media(max-width:600px){.logo b{display:none}.nav{gap:8px}.brand{gap:8px}.act .btn{padding:.5em .8em;font-size:.72rem;white-space:nowrap}.soc a{width:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.tr{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4v-1.5c0-.3.2-.5.5-.5z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-wz" viewBox="0 0 24 24"><path d="M12 3.5c-4.4 0-8 3.3-8 7.4 0 1.6.5 3 1.4 4.2-.3 1.4-1 2.3-1.6 2.9 1.5 0 2.8-.5 3.7-1.2 1.1.5 2.3.7 3.5.7 4.4 0 8-3.3 8-7.4S16.4 3.5 12 3.5z"/><circle cx="9.3" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="14.7" cy="10" r=".9" fill="currentColor" stroke="none"/><path d="M9 13c1.7 1.6 4.3 1.6 6 0"/></symbol>
+</defs></svg>
+
+<header class="nav">
+  <div class="brand">
+    <a class="logo" href="#top"><img src="media/logo.png" onerror="this.onerror=null;this.src='https://zenacafe.shop/__l5e/assets-v1/19bdae64-e77a-408d-a639-f0f24c8ba4b6/zena-logo.png'" alt="זינה"><b data-ar="كافيه زينة">בית קפה זינה</b></a>
+    <div class="soc">
+      <a data-go="ig" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
+      <a data-go="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+      <a data-go="fb" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ic"><use href="#i-fb"/></svg></a>
+    </div>
+  </div>
+  <nav>
+    <a href="#about" data-ar="نبذة عنّا">קצת עלינו</a>
+    <a href="#menu" data-ar="القائمة">תפריט</a>
+    <a href="#order" data-ar="كيف تطلب">איך מזמינים</a>
+    <a href="#visit" data-ar="كيف تصل">איך מגיעים</a>
+  </nav>
+  <div class="act">
+    <a class="btn p" data-go="scan" data-ar="للقائمة - مسح باركود QR">לתפריט - סריקת ברקוד QR</a>
+    <button class="btn" id="lang" type="button">عربي</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <!-- סרטון הרקע: שימו את הקובץ ב-media/hero.mp4 (ותמונת פתיחה ב-media/hero-poster.jpg) -->
+  <video autoplay muted loop playsinline preload="auto" poster="media/hero-poster.jpg"><source src="media/hero.mp4" type="video/mp4"></video>
+  <div class="hc">
+    <p class="k" data-ar="من الطاولة، للاستلام أو التوصيل">מהשולחן, לאיסוף או למשלוח</p>
+    <div class="tt"><img src="media/logo.png" onerror="this.onerror=null;this.src='https://zenacafe.shop/__l5e/assets-v1/19bdae64-e77a-408d-a639-f0f24c8ba4b6/zena-logo.png'" alt=""><h1 data-ar="كافيه <em>زينة</em>">בית קפה <em>זינה</em></h1></div>
+    <p class="lead" data-ar="قهوة وحلويات وأكل طيب. اطلب من طاولتك، للاستلام أو التوصيل، مع قائمة بصرية بلغة الإشارة.">קפה, קינוחים ואוכל טוב. מזמינים מהשולחן, באיסוף או במשלוח, עם תפריט חזותי בשפת סימנים.</p>
+    <div class="row">
+      <a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
+      <a class="btn" href="#menu" data-ar="القائمة">תפריט</a>
+    </div>
+  </div>
+</section>
+
+<div class="mq"><div class="tr" id="tr">
+  <span data-ar="مشروبات باردة">משקאות קרים</span><span data-ar="مشروبات ساخنة">משקאות חמים</span><span data-ar="حلويات">קינוחים</span><span data-ar="مأكولات">אוכל</span>
+</div></div>
+
+<section class="sec about" id="about">
+  <h2 class="rv" data-ar="نبذة عنّا.">קצת עלינו.</h2>
+  <p class="rv" data-ar="أهلاً بكم في مقهى مميز ومتاح للجميع. طاقمنا مكوّن بالكامل من أشخاص صمّ وثقال السمع يتحدثون بلغة الإشارة.">ברוכים הבאים לבית קפה מיוחד ונגיש לכולם. הצוות שלנו מורכב כולו מאנשים חירשים וכבדי שמיעה הדוברים שפת סימנים.</p>
+  <p class="rv" data-ar="قائمتنا متاحة بالكامل – ببساطة امسحوا الباركود على الطاولة، شاهدوا المقاطع القصيرة بلغة الإشارة، وبإمكانكم الطلب والتواصل مع الطاقم بسهولة ومتعة.">התפריט שלנו מונגש במלואו – פשוט סרקו את הברקוד בשולחן, צפו בסרטונים הקצרים בשפת הסימנים, ותוכלו להזמין ולתקשר עם הצוות בקלות ובכיף.</p>
+  <p class="rv" data-ar="نؤمن بأن القهوة الجيدة تجمع الناس، ويسعدنا أن نستضيف كل واحد وواحدة منكم ونخدمكم بمحبة، دون أي تمييز على أساس الدين أو العرق أو الجنس أو الإعاقة.">אנחנו מאמינים שקפה טוב מחבר בין אנשים, ונשמח לארח ולשרת כל אחד ואחת מכם באהבה, ללא הבדל דת, גזע, מין או מוגבלות.</p>
+</section>
+
+<section class="sec" id="menu">
+  <p class="k" data-ar="القائمة">התפריט</p>
+  <h2 data-ar="ماذا عندنا.">מה אצלנו.</h2>
+  <div class="grid">
+    <a class="card rv" href="#cat-cold"><div class="ph"><img src="media/cold.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="20 صنف">20 פריטים</small><h3 data-ar="مشروبات باردة">משקאות קרים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-hot"><div class="ph"><img src="media/hot.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مشروبات ساخنة">משקאות חמים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-dessert"><div class="ph"><img src="media/dessert.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="28 صنف">28 פריטים</small><h3 data-ar="حلويات">קינוחים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-food"><div class="ph"><img src="media/food.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مأكولات">אוכל</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+  </div>
+  <a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
+</section>
+
+<section class="sec" id="order">
+  <p class="k" data-ar="كيف تطلب">איך מזמינים</p>
+  <h2 data-ar="ثلاث خطوات، بلا طابور.">שלושה צעדים, בלי תור.</h2>
+  <div class="steps">
+    <div class="rv"><b>01</b><h3 data-ar="امسح">סורקים</h3><p data-ar="امسح الباركود الموجود على الطاولة.">סורקים את הברקוד שעל השולחן.</p></div>
+    <div class="rv"><b>02</b><h3 data-ar="اختر">בוחרים</h3><p data-ar="تصفّح القائمة البصرية وأضف إلى السلة.">גוללים בתפריט החזותי ומוסיפים לסל.</p></div>
+    <div class="rv"><b>03</b><h3 data-ar="استلم">מקבלים</h3><p data-ar="إلى الطاولة، أو للاستلام، أو التوصيل.">לשולחן, לאיסוף או למשלוח.</p></div>
+  </div>
+  <div class="row">
+    <a class="btn p" data-go="scan" data-ar="للقائمة - مسح باركود QR">לתפריט - סריקת ברקוד QR</a>
+    <a class="btn" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
+  </div>
+</section>
+
+<section class="sec end" id="visit">
+  <p class="k" data-ar="كيف تصل">איך מגיעים</p>
+  <h2 data-ar="طاولتك بانتظارك.">השולחן שלך מחכה.</h2>
+  <p data-ar="اطلب للاستلام أو التوصيل، أو امسح الباركود على الطاولة.">הזמנה לאיסוף או למשלוח, או סריקה בשולחן.</p>
+  <div class="links">
+    <a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
+    <a class="btn" data-go="scan" data-ar="للقائمة - مسح باركود QR">לתפריט - סריקת ברקוד QR</a>
+  </div>
+  <!-- המפה מציגה את כפר קרע. לסימון מדויק של בית הקפה החליפו את q= בכתובת המלאה -->
+  <iframe class="map" title="כפר קרע" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%D7%9B%D7%A4%D7%A8%20%D7%A7%D7%A8%D7%A2&z=14&output=embed"></iframe>
+  <div class="links"><a class="btn waze" data-go="waze" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wz"/></svg><span data-ar="تنقّل بواسطة Waze">נווטו עם Waze</span></a></div>
+  <div class="links">
+    <a class="btn sb" data-go="ig" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg><span data-ar="إنستغرام">אינסטגרם</span></a>
+    <a class="btn sb" data-go="wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span data-ar="واتساب">וואטסאפ</span></a>
+    <a class="btn sb" data-go="fb" target="_blank" rel="noopener"><svg class="ic"><use href="#i-fb"/></svg><span data-ar="فيسبوك">פייסבוק</span></a>
+  </div>
+</section>
+
+<footer><span data-ar="© كافيه زينة">© בית קפה זינה</span><span>+972 50-289-2947</span></footer>
+
+<div class="mp" id="mp" hidden>
+  <div class="mh"><a class="btn" href="#menu" data-ar="→ العودة للقائمة">→ חזרה לתפריט</a><h2 id="mt" data-ar="القائمة">התפריט</h2></div>
+  <div class="tabs" id="tb"></div>
+  <div id="mi"></div>
+  <div class="links"><a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a></div>
+</div>
+
+<div class="cb" id="cb" hidden><span id="cbt"></span><a class="btn p" href="#order-form" data-ar="للطلب">להזמנה</a></div>
+
+<div class="om" id="om" hidden>
+  <div class="ob" role="dialog" aria-modal="true">
+    <a class="x" href="#menu" aria-label="Close">✕</a>
+    <h2 data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</h2>
+    <div class="seg">
+      <label><input type="radio" name="m" value="p" checked><span data-ar="استلام">איסוף</span></label>
+      <label><input type="radio" name="m" value="d"><span data-ar="توصيل">משלוח</span></label>
+    </div>
+    <input id="fn" autocomplete="name" placeholder="שם מלא" data-pha="الاسم الكامل">
+    <input id="fp" type="tel" autocomplete="tel" placeholder="טלפון" data-pha="رقم الهاتف">
+    <input id="fa" autocomplete="street-address" placeholder="כתובת למשלוח (עיר, רחוב, מספר)" data-pha="عنوان التوصيل (المدينة، الشارع، الرقم)" hidden>
+    <p class="k" data-ar="ماذا تطلب؟">מה מזמינים?</p>
+    <div class="ol" id="ol"></div>
+    <textarea id="fo" rows="2" placeholder="הערות להזמנה (לא חובה)" data-pha="ملاحظات (اختياري)"></textarea>
+    <div class="tl"><span data-ar="المجموع">סה״כ</span> <b id="ot">0 ₪</b></div>
+    <button class="btn p" id="os" type="button" data-ar="أرسل الطلب عبر واتساب">שלחו הזמנה בוואטסאפ</button>
+    <p class="er" id="oe"></p>
+    <p class="note" data-ar="يُرسل الطلب عبر واتساب إلى المقهى، وسيؤكده الطاقم برسالة.">ההזמנה נשלחת בוואטסאפ לבית הקפה, והצוות יאשר אותה בהודעה.</p>
+  </div>
+</div>
+
+<script>
+// ===== הגדרות: עדכנו כאן את הקישורים =====
+const CFG={
+  order:'#order-form',       // חלון ההזמנה
+  scan:'#cat-cold',          // חלון התפריט. את הקישור הזה (עם הכתובת של האתר לפניו) אפשר לשים בקוד ה-QR של השולחן
+  wa:'https://wa.me/972502892947',
+  waze:'https://waze.com/ul?q=%D7%9B%D7%A4%D7%A8%20%D7%A7%D7%A8%D7%A2&navigate=yes', // להחליף בכתובת מדויקת של בית הקפה
+  ig:'https://www.instagram.com/zena.icecream?igsh=MXBlZDh0anIwMnRxNA==',
+  fb:'https://www.facebook.com/share/1HAZuiqk6s/?mibextid=wwXIfr'
+};
+const $=id=>document.getElementById(id),q=s=>[...document.querySelectorAll(s)];
+q('[data-go]').forEach(a=>a.href=CFG[a.dataset.go]);
+
+// שפה: עברית / ערבית
+const tr=$('tr');tr.innerHTML+=tr.innerHTML;
+function setL(l){
+  document.documentElement.lang=l;
+  q('[data-ar]').forEach(e=>{if(e.dataset.he===undefined)e.dataset.he=e.innerHTML;e.innerHTML=l==='ar'?e.dataset.ar:e.dataset.he});
+  $('lang').textContent=l==='ar'?'עברית':'عربي';
+  try{localStorage.setItem('zl',l)}catch(_){}
+  q('[data-pha]').forEach(e=>{if(e.dataset.phe===undefined)e.dataset.phe=e.placeholder;e.placeholder=l==='ar'?e.dataset.pha:e.dataset.phe});
+  route();
+}
+let L='he';try{L=localStorage.getItem('zl')||'he'}catch(_){}
+$('lang').onclick=()=>{L=L==='ar'?'he':'ar';setL(L)};
+
+// חשיפה בגלילה + ספירה
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+}),{threshold:.2});
+q('.rv').forEach(e=>io.observe(e));
+
+// עמוד קטגוריה: תמונות + סרטוני שפת סימנים. לכל פריט שורה אחת, שכפלו לפי הצורך
+const MENU={
+  cold:{he:'משקאות קרים',ar:'مشروبات باردة',items:[
+    {he:'אייס פסיפלורה',ar:'آيس بسفلورا',vid:'media/1783587301521-71yk1mk2vi-11.mp4',p:10},
+    {he:'בלו',ar:'بلو',vid:'media/1783587277204-d31q0kqkljg-7.mp4',p:7},
+    {he:'רד בול',ar:'ريدبول',vid:'media/1783587262879-9fszh7s2vxo-5.mp4',p:7},
+    {he:'ספרייט',ar:'سبرايت',vid:'media/1783587470904-sy3wkmu4ame-40.mp4',p:7},
+    {he:'סודה',ar:'سودا',vid:'media/1783587257604-c0bltrap76n-4.mp4',p:7},
+    {he:'מיץ תפוזים טרי',ar:'عصير برتقال طازج',vid:'media/1783587290160-zfyl92re5bm-9.mp4',p:10},
+    {he:'מיץ פירות יער ובננה',ar:'عصير توت وموز',vid:'media/1783587500084-769dx4fxac-44.mp4',p:7},
+    {he:'מיץ ענבים',ar:'عصير عنب',vid:'media/1783587283424-2dcpslximi2-8.mp4',p:7},
+    {he:'קולה',ar:'كولا',vid:'media/1783587244369-2scpc99ji9d-2.mp4',p:7},
+    {he:'קולה זירו',ar:'كولا زيرو',vid:'media/1783587251388-y4x8aclvke-3.mp4',p:7},
+    {he:'לימונדת מנטה קרה',ar:'ليموناضة بالنعناع المثلج',vid:'media/1783587296451-k1ad7erdyj-10.mp4',p:20},
+    {he:'מים',ar:'ماء',vid:'media/1783587237827-tq3xfwqqcq-1.mp4',p:5},
+    {he:'מוחיטו',ar:'مخيتو',vid:'media/1783587505895-p3db2vkjji-45.mp4',p:20},
+    {he:'מילקשייק',ar:'ميلك شيك',vid:'media/1783587334058-wp3qwm25xc9-16.mp4',p:25},
+    {he:'שייק פירות',ar:'ميلك شيك فواكة',vid:'media/1783587327302-i39936n6j8a-15.mp4',p:25},
+    {he:'XL',ar:'XL',vid:'media/1783587269692-7aw5bvdi8w-6-xl.mp4',p:7}
+  ]},
+  hot:{he:'משקאות חמים',ar:'مشروبات ساخنة',items:[
+    {he:'אספרסו',ar:'إسبريسو',vid:'media/1783587357464-djv5e8azx6o-20.mp4',p:7},
+    {he:'סחלב',ar:'سحلب',vid:'media/1783587510204-phawolaumq-46.mp4',p:20},
+    {he:'תה',ar:'شاي',vid:'media/1783587479303-dt40bhfagwh-41.mp4',p:10},
+    {he:'קפה הפוך קטן',ar:'كابتشينو صغير',vid:'media/1783587351563-kgo0sdye9w-19.mp4',p:10},
+    {he:'קפה הפוך גדול',ar:'كابتشينو كبير',vid:'media/1783587345715-ljg3r5biavf-18.mp4',p:15}
+  ]},
+  dessert:{he:'קינוחים',ar:'حلويات',items:[]},
+  food:{he:'אוכל',ar:'مأكولات',items:[]}
+};
+// ===== סל והזמנה =====
+const ALL=[],BY={},cart={};
+for(const c in MENU)MENU[c].items.forEach(i=>{i.id=i.vid.slice(6,-4);i.c=c;ALL.push(i);BY[i.id]=i});
+const nm=i=>document.documentElement.lang==='ar'?i.ar:i.he;
+const cnt=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+const tot=()=>ALL.reduce((a,i)=>a+(cart[i.id]||0)*(i.p||0),0);
+const qtyH=i=>{const n=cart[i.id]||0;return n?`<button class="qb" type="button" data-a="-" data-id="${i.id}" aria-label="-">−</button><b>${n}</b><button class="qb" type="button" data-a="+" data-id="${i.id}" aria-label="+">+</button>`:`<button class="btn p" type="button" data-a="+" data-id="${i.id}">${document.documentElement.lang==='ar'?'أضف للسلة':'הוסף לסל'}</button>`};
+function upd(){
+  q('.qty').forEach(d=>d.innerHTML=qtyH(BY[d.dataset.id]));
+  const n=cnt(),ar=document.documentElement.lang==='ar';
+  $('cb').hidden=!n||!$('om').hidden;
+  $('cbt').textContent=(ar?n+' أصناف':n+' פריטים')+' · '+tot()+' ₪';
+  $('ot').textContent=tot()+' ₪';
+}
+function renderOL(){
+  $('ol').innerHTML=Object.keys(MENU).filter(c=>MENU[c].items.length).map(c=>`<h4>${document.documentElement.lang==='ar'?MENU[c].ar:MENU[c].he}</h4>`+MENU[c].items.map(i=>`<div class="or"><span>${nm(i)} <em>${i.p?i.p+' ₪':''}</em></span><span class="qty" data-id="${i.id}"></span></div>`).join('')).join('');
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;
+  const id=b.dataset.id,n=Math.max(0,(cart[id]||0)+(b.dataset.a==='+'?1:-1));
+  if(n)cart[id]=n;else delete cart[id];
+  upd();
+});
+q('[name=m]').forEach(r=>r.onchange=()=>{$('fa').hidden=document.querySelector('[name=m]:checked').value!=='d'});
+$('om').onclick=e=>{if(e.target===$('om'))location.hash='menu'};
+$('os').onclick=()=>{
+  const ar=document.documentElement.lang==='ar',d=document.querySelector('[name=m]:checked').value==='d';
+  const n=$('fn').value.trim(),ph=$('fp').value.trim(),ad=$('fa').value.trim(),no=$('fo').value.trim();
+  const items=ALL.filter(i=>cart[i.id]);
+  const err=!items.length?(ar?'اختر صنفًا واحدًا على الأقل.':'בחרו לפחות פריט אחד.'):!n?(ar?'أدخل اسمك.':'הזינו שם.'):!ph?(ar?'أدخل رقم الهاتف.':'הזינו טלפון.'):(d&&!ad)?(ar?'أدخل عنوان التوصيل.':'הזינו כתובת למשלוח.'):'';
+  $('oe').textContent=err;if(err)return;
+  const L=ar?['طلب جديد','الاسم','الهاتف','العنوان','ملاحظات','المجموع','توصيل','استلام']:['הזמנה חדשה','שם','טלפון','כתובת','הערות','סה״כ','משלוח','איסוף'];
+  const msg=[L[0]+' ('+(d?L[6]:L[7])+')',L[1]+': '+n,L[2]+': '+ph,d?L[3]+': '+ad:'',...items.map(i=>'• '+cart[i.id]+' × '+nm(i)+(i.p?' — '+cart[i.id]*i.p+' ₪':'')),no?L[4]+': '+no:'',L[5]+': '+tot()+' ₪'].filter(Boolean).join('\n');
+  window.open(CFG.wa+'?text='+encodeURIComponent(msg),'_blank');
+};
+
+// תמונת פריט: מחפשים קובץ עם אותו שם כמו הסרטון, בסיומת png / jpg / jpeg / webp. אם אין, הסרטון מוצג לבד
+const EXT=['png','jpg','jpeg','webp'];
+function ie(i){const n=+i.dataset.n;if(n<EXT.length){i.dataset.n=n+1;i.src=i.dataset.b+'.'+EXT[n]}else{const d=i.parentElement;d.nextElementSibling.classList.add('w');d.remove()}}
+function route(){
+  const h=location.hash,key=h.startsWith('#cat-')?h.slice(5):'';
+  const k=Object.hasOwn(MENU,key)&&MENU[key],oo=h==='#order-form',ar=document.documentElement.lang==='ar';
+  $('mp').hidden=!k;$('om').hidden=!oo;document.body.style.overflow=k||oo?'hidden':'';
+  if(k){
+    $('tb').innerHTML=Object.keys(MENU).map(c=>`<a class="chip${c===key?' on':''}" href="#cat-${c}">${ar?MENU[c].ar:MENU[c].he}</a>`).join('');
+    $('mi').innerHTML=k.items.length?k.items.map(i=>`<article class="it"><h3>${nm(i)} <em>${i.p?i.p+' ₪':''}</em></h3><div class="ph"><img src="media/${i.id}.png" data-b="media/${i.id}" data-n="1" alt="" onerror="ie(this)"></div><div class="ph"><video src="${i.vid}" controls playsinline preload="none"></video></div><div class="qty" data-id="${i.id}"></div></article>`).join(''):`<p class="k">${ar?'ستتم إضافة الأصناف قريبًا.':'הפריטים יתווספו בקרוב.'}</p>`;
+  }
+  if(oo)renderOL();
+  upd();
+}
+addEventListener('hashchange',route);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('mp').hidden||!$('om').hidden))location.hash='menu'});
+route();
+if(L==='ar')setL('ar');
+</script>
+</body>
+</html>
