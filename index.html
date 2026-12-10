@@ -129,6 +129,7 @@ body{text-align:center}
 </header>
 
 <section class="hero" id="top">
+  <!-- סרטון הרקע: שימו את הקובץ ב-media/hero.mp4 (ותמונת פתיחה ב-media/hero-poster.jpg) -->
   <video autoplay muted loop playsinline preload="auto" poster="media/hero-poster.jpg"><source src="media/hero.mp4" type="video/mp4"></video>
   <div class="hc">
     <p class="k" data-ar="من الطاولة، للاستلام أو التوصيل">מהשולחן, לאיסוף או למשלוח</p>
@@ -156,10 +157,10 @@ body{text-align:center}
   <p class="k" data-ar="القائمة">התפריט</p>
   <h2 data-ar="ماذا عندنا.">מה אצלנו.</h2>
   <div class="grid">
-    <a class="card rv" href="#cat-cold"><div class="ph"><img src="media/cold.jpg" alt="" loading="lazy"></div><small data-ar="20 صنف">20 פריטים</small><h3 data-ar="مشروبات باردة">משקאות קרים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
-    <a class="card rv" href="#cat-hot"><div class="ph"><img src="media/hot.jpg" alt="" loading="lazy"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مشروبات ساخنة">משקאות חמים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
-    <a class="card rv" href="#cat-dessert"><div class="ph"><img src="media/dessert.jpg" alt="" loading="lazy"></div><small data-ar="28 صنف">28 פריטים</small><h3 data-ar="حلويات">קינוחים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
-    <a class="card rv" href="#cat-food"><div class="ph"><img src="media/food.jpg" alt="" loading="lazy"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مأكولات">אוכל</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-cold"><div class="ph"><img src="media/cold.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="20 صنف">20 פריטים</small><h3 data-ar="مشروبات باردة">משקאות קרים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-hot"><div class="ph"><img src="media/hot.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مشروبات ساخنة">משקאות חמים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-dessert"><div class="ph"><img src="media/dessert.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="28 صنف">28 פריטים</small><h3 data-ar="حلويات">קינוחים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-food"><div class="ph"><img src="media/food.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مأكولات">אוכל</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
   </div>
   <a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
 </section>
@@ -186,6 +187,7 @@ body{text-align:center}
     <a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
     <a class="btn" data-go="scan" data-ar="للقائمة - مسح باركود QR">לתפריט - סריקת ברקוד QR</a>
   </div>
+  <!-- המפה מציגה את כפר קרע. לסימון מדויק של בית הקפה החליפו את q= בכתובת המלאה -->
   <iframe class="map" title="כפר קרע" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%D7%9B%D7%A4%D7%A8%20%D7%A7%D7%A8%D7%A2&z=14&output=embed"></iframe>
   <div class="links"><a class="btn waze" data-go="waze" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wz"/></svg><span data-ar="تنقّل بواسطة Waze">נווטו עם Waze</span></a></div>
   <div class="links">
@@ -228,18 +230,19 @@ body{text-align:center}
 </div>
 
 <script>
+// ===== הגדרות: עדכנו כאן את הקישורים =====
 const CFG={
-  order:'#order-form',
-  scan:'#cat-cold',
+  order:'#order-form',       // חלון ההזמנה
+  scan:'#cat-cold',          // חלון התפריט. את הקישור הזה (עם הכתובת של האתר לפניו) אפשר לשים בקוד ה-QR של השולחן
   wa:'https://wa.me/972502892947',
-  waze:'https://waze.com/ul?q=%D7%9B%D7%A4%D7%A8%20%D7%A7%D7%A8%D7%A2&navigate=yes',
+  waze:'https://waze.com/ul?q=%D7%9B%D7%A4%D7%A8%20%D7%A7%D7%A8%D7%A2&navigate=yes', // להחליף בכתובת מדויקת של בית הקפה
   ig:'https://www.instagram.com/zena.icecream?igsh=MXBlZDh0anIwMnRxNA==',
   fb:'https://www.facebook.com/share/1HAZuiqk6s/?mibextid=wwXIfr'
 };
-const fixMedia=p=>(!p||p.startsWith('media/')||p.startsWith('http'))?p:'media/'+p.replace(/^\/+/,'');
 const $=id=>document.getElementById(id),q=s=>[...document.querySelectorAll(s)];
 q('[data-go]').forEach(a=>a.href=CFG[a.dataset.go]);
 
+// שפה: עברית / ערבית
 const tr=$('tr');tr.innerHTML+=tr.innerHTML;
 function setL(l){
   document.documentElement.lang=l;
@@ -252,11 +255,13 @@ function setL(l){
 let L='he';try{L=localStorage.getItem('zl')||'he'}catch(_){}
 $('lang').onclick=()=>{L=L==='ar'?'he':'ar';setL(L)};
 
+// חשיפה בגלילה + ספירה
 const io=new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
 }),{threshold:.2});
 q('.rv').forEach(e=>io.observe(e));
 
+// עמוד קטגוריה: תמונות + סרטוני שפת סימנים. לכל פריט שורה אחת, שכפלו לפי הצורך
 const MENU={
   cold:{he:'משקאות קרים',ar:'مشروبات باردة',items:[
     {he:'אייס פסיפלורה',ar:'آيس بسفلورا',vid:'media/1783587301521-71yk1mk2vi-11.mp4',p:10},
@@ -289,4 +294,91 @@ const MENU={
   dessert:{he:'קינוחים',ar:'حلويات',items:[
     {he:'גלידה אמריקאית',ar:'آيس كريم أميركي',vid:'media/1783587321312-3hintil01lv-14.mp4',p:0},
     {he:'פנקייקים',ar:'بان كيك',vid:'media/1783587442102-1t1b13qbjwu-35.mp4',p:25},
-    {he:'בוואריה',ar:'بفاريا',vid:'media/17835
+    {he:'בוואריה',ar:'بفاريا',vid:'media/1783587515582-cj7srrdftbr-47.mp4',p:0},
+    {he:'גלידה',ar:'بوظة',vid:'media/1783587452631-1mdkf6rp1rt-37.mp4',p:10},
+    {he:'טרי שוקולד',ar:'تري شوكولاتة',vid:'media/1783587417584-gcf6n6m49xv-31.mp4',p:15},
+    {he:'עוגת גבינה',ar:'تشيز كيك',vid:'media/1783587406476-vyka3txvygh-29.mp4',p:15},
+    {he:'טירמיסו',ar:'تيراميسو',vid:'media/1783587411975-24ki666x3cw-30.mp4',p:15},
+    {he:'סופלה שוקולד',ar:'سوفليه الشوكولاتة',vid:'media/1783587400727-3idevel8b9j-28.mp4',p:15},
+    {he:'סינבון',ar:'سينابون',vid:'media/1783587464950-vb45hzq55fa-39.mp4',p:25},
+    {he:'כדורי ופל',ar:'كرات الوافل',vid:'media/1783587429174-te1gx646etk-33.mp4',p:10},
+    {he:'קרפ צרפתי',ar:'كريب فرنسي',vid:'media/1783587436363-jggy978wk1-34.mp4',p:20},
+    {he:'עוגה בהתאמה אישית',ar:'كعكة شخصية',vid:'media/1783587395507-qe65edyfh5-27.mp4',p:15},
+    {he:'קונאפה',ar:'كنافة',vid:'media/1783587494699-iuoun1ydfvc-43.mp4',p:15},
+    {he:'לילות ביירות',ar:'ليالي بيروت',vid:'media/1783587488999-9cl3pidn27l-42.mp4',p:0},
+    {he:'מיני פנקייקים',ar:'ميني بان كيك',vid:'media/1783587447313-il9josjpva-36.mp4',p:10},
+    {he:'ופל בלגי',ar:'وافل بلجيكي',vid:'media/1783587423147-05q0vhn8nhdq-32.mp4',p:25}
+  ]},
+  food:{he:'אוכל',ar:'مأكولات',items:[
+    {he:'אננס פרוס',ar:'أناناس مقطع',vid:'media/1783587390189-dva9qvt1sls-26.mp4',p:15},
+    {he:'אבטיח פרוס',ar:'بطيخ مقطع',vid:'media/1783587459991-ljc5ioop4s-38.mp4',p:10},
+    {he:'סלט ירקות',ar:'سلطة خضار',vid:'media/1783587366706-6sa0l8s8glj-22.mp4',p:20},
+    {he:'סלט פירות',ar:'سلطة فواكة',vid:'media/1783587379010-c1w98x3p16b-24.mp4',p:15},
+    {he:'כריך בריא',ar:'سندويش صحي',vid:'media/1783587373872-ujzlb6xyeut-23.mp4',p:15},
+    {he:'פרי אננס',ar:'فاكهة الأناناس',vid:'media/1783587384709-43zwy9gekev-25.mp4',p:15},
+    {he:'יוגורט',ar:'يوجورت',vid:'media/1783587314995-qdhb7rslvyb-13.mp4',p:25}
+  ]}
+};
+// ===== סל והזמנה =====
+const ALL=[],BY={},cart={};
+for(const c in MENU)MENU[c].items.forEach(i=>{i.id=i.vid.slice(6,-4);i.c=c;ALL.push(i);BY[i.id]=i});
+// כרטיסי הקטגוריות בתפריט: מספר פריטים אמיתי ותמונת הפריט הראשון בקטגוריה
+q('a.card[href^="#cat-"]').forEach(a=>{
+  const m=MENU[a.getAttribute('href').slice(5)],n=m.items.length,sm=a.querySelector('small'),im=a.querySelector('img');
+  sm.textContent=n+' פריטים';sm.dataset.ar=n>10||n===1?n+' صنف':n+' أصناف';
+  if(n&&im){im.dataset.b='media/'+m.items[0].id;im.dataset.n=1;im.setAttribute('onerror','ie(this)');im.src=im.dataset.b+'.png'}
+});
+const nm=i=>document.documentElement.lang==='ar'?i.ar:i.he;
+const cnt=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+const tot=()=>ALL.reduce((a,i)=>a+(cart[i.id]||0)*(i.p||0),0);
+const qtyH=i=>{const n=cart[i.id]||0;return n?`<button class="qb" type="button" data-a="-" data-id="${i.id}" aria-label="-">−</button><b>${n}</b><button class="qb" type="button" data-a="+" data-id="${i.id}" aria-label="+">+</button>`:`<button class="btn p" type="button" data-a="+" data-id="${i.id}">${document.documentElement.lang==='ar'?'أضف للسلة':'הוסף לסל'}</button>`};
+function upd(){
+  q('.qty').forEach(d=>d.innerHTML=qtyH(BY[d.dataset.id]));
+  const n=cnt(),ar=document.documentElement.lang==='ar';
+  $('cb').hidden=!n||!$('om').hidden;
+  $('cbt').textContent=(ar?(n===1?'صنف واحد':n+' أصناف'):(n===1?'פריט אחד':n+' פריטים'))+(tot()?' · '+tot()+' ₪':'');
+  $('ot').textContent=tot()+' ₪';
+}
+function renderOL(){
+  $('ol').innerHTML=Object.keys(MENU).filter(c=>MENU[c].items.length).map(c=>`<h4>${document.documentElement.lang==='ar'?MENU[c].ar:MENU[c].he}</h4>`+MENU[c].items.map(i=>`<div class="or"><span>${nm(i)} <em>${i.p?i.p+' ₪':''}</em></span><span class="qty" data-id="${i.id}"></span></div>`).join('')).join('');
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;
+  const id=b.dataset.id,n=Math.max(0,(cart[id]||0)+(b.dataset.a==='+'?1:-1));
+  if(n)cart[id]=n;else delete cart[id];
+  upd();
+});
+q('[name=m]').forEach(r=>r.onchange=()=>{$('fa').hidden=document.querySelector('[name=m]:checked').value!=='d'});
+$('om').onclick=e=>{if(e.target===$('om'))location.hash='menu'};
+$('os').onclick=()=>{
+  const ar=document.documentElement.lang==='ar',d=document.querySelector('[name=m]:checked').value==='d';
+  const n=$('fn').value.trim(),ph=$('fp').value.trim(),ad=$('fa').value.trim(),no=$('fo').value.trim();
+  const items=ALL.filter(i=>cart[i.id]);
+  const err=!items.length?(ar?'اختر صنفًا واحدًا على الأقل.':'בחרו לפחות פריט אחד.'):!n?(ar?'أدخل اسمك.':'הזינו שם.'):!ph?(ar?'أدخل رقم الهاتف.':'הזינו טלפון.'):(d&&!ad)?(ar?'أدخل عنوان التوصيل.':'הזינו כתובת למשלוח.'):'';
+  $('oe').textContent=err;if(err)return;
+  const L=ar?['طلب جديد','الاسم','الهاتف','العنوان','ملاحظات','المجموع','توصيل','استلام']:['הזמנה חדשה','שם','טלפון','כתובת','הערות','סה״כ','משלוח','איסוף'];
+  const msg=[L[0]+' ('+(d?L[6]:L[7])+')',L[1]+': '+n,L[2]+': '+ph,d?L[3]+': '+ad:'',...items.map(i=>'• '+cart[i.id]+' × '+nm(i)+(i.p?' — '+cart[i.id]*i.p+' ₪':'')),no?L[4]+': '+no:'',L[5]+': '+tot()+' ₪'].filter(Boolean).join('\n');
+  window.open(CFG.wa+'?text='+encodeURIComponent(msg),'_blank');
+};
+
+// תמונת פריט: מחפשים קובץ עם אותו שם כמו הסרטון, בסיומת png / jpg / jpeg / webp. אם אין, הסרטון מוצג לבד
+const EXT=['png','jpg','jpeg','webp'];
+function ie(i){const n=+i.dataset.n;if(n<EXT.length){i.dataset.n=n+1;i.src=i.dataset.b+'.'+EXT[n]}else{const d=i.parentElement;d.nextElementSibling.classList.add('w');d.remove()}}
+function route(){
+  const h=location.hash,key=h.startsWith('#cat-')?h.slice(5):'';
+  const k=Object.hasOwn(MENU,key)&&MENU[key],oo=h==='#order-form',ar=document.documentElement.lang==='ar';
+  $('mp').hidden=!k;$('om').hidden=!oo;document.body.style.overflow=k||oo?'hidden':'';
+  if(k){
+    $('tb').innerHTML=Object.keys(MENU).map(c=>`<a class="chip${c===key?' on':''}" href="#cat-${c}">${ar?MENU[c].ar:MENU[c].he}</a>`).join('');
+    $('mi').innerHTML=k.items.length?k.items.map(i=>`<article class="it"><h3>${nm(i)} <em>${i.p?i.p+' ₪':''}</em></h3><div class="ph"><img src="media/${i.id}.png" data-b="media/${i.id}" data-n="1" alt="" onerror="ie(this)"></div><div class="ph"><video src="${i.vid}" controls playsinline preload="none"></video></div><div class="qty" data-id="${i.id}"></div></article>`).join(''):`<p class="k">${ar?'ستتم إضافة الأصناف قريبًا.':'הפריטים יתווספו בקרוב.'}</p>`;
+  }
+  if(oo)renderOL();
+  upd();
+}
+addEventListener('hashchange',route);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&(!$('mp').hidden||!$('om').hidden))location.hash='menu'});
+route();
+if(L==='ar')setL('ar');
+</script>
+</body>
+</html>
