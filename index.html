@@ -109,7 +109,7 @@ body{text-align:center}
 
 <header class="nav">
   <div class="brand">
-    <a class="logo" href="#top"><img src="media/logo.png" onerror="this.onerror=null;this.src='https://zenacafe.shop/__l5e/assets-v1/19bdae64-e77a-408d-a639-f0f24c8ba4b6/zena-logo.png'" alt="זינה"><b data-ar="كافيه زينة">בית קפה זינה</b></a>
+    <a class="logo" href="#top"><img data-m="logo.png" onerror="this.onerror=null;this.src='https://zenacafe.shop/__l5e/assets-v1/19bdae64-e77a-408d-a639-f0f24c8ba4b6/zena-logo.png'" alt="זינה"><b data-ar="كافيه زينة">בית קפה זינה</b></a>
     <div class="soc">
       <a data-go="ig" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
       <a data-go="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
@@ -129,11 +129,11 @@ body{text-align:center}
 </header>
 
 <section class="hero" id="top">
-  <!-- סרטון הרקע: שימו את הקובץ ב-media/hero.mp4 (ותמונת פתיחה ב-media/hero-poster.jpg) -->
-  <video autoplay muted loop playsinline preload="auto" poster="media/hero-poster.jpg"><source src="media/hero.mp4" type="video/mp4"></video>
+  <!-- סרטון הרקע: hero.mp4 ותמונת פתיחה hero-poster.jpg, בתיקייה שמוגדרת ב-MEDIA בסקריפט -->
+  <video id="hv" autoplay muted loop playsinline preload="auto"></video>
   <div class="hc">
     <p class="k" data-ar="من الطاولة، للاستلام أو التوصيل">מהשולחן, לאיסוף או למשלוח</p>
-    <div class="tt"><img src="media/logo.png" onerror="this.onerror=null;this.src='https://zenacafe.shop/__l5e/assets-v1/19bdae64-e77a-408d-a639-f0f24c8ba4b6/zena-logo.png'" alt=""><h1 data-ar="كافيه <em>زينة</em>">בית קפה <em>זינה</em></h1></div>
+    <div class="tt"><img data-m="logo.png" onerror="this.onerror=null;this.src='https://zenacafe.shop/__l5e/assets-v1/19bdae64-e77a-408d-a639-f0f24c8ba4b6/zena-logo.png'" alt=""><h1 data-ar="كافيه <em>زينة</em>">בית קפה <em>זינה</em></h1></div>
     <p class="lead" data-ar="قهوة وحلويات وأكل طيب. اطلب من طاولتك، للاستلام أو التوصيل، مع قائمة بصرية بلغة الإشارة.">קפה, קינוחים ואוכל טוב. מזמינים מהשולחן, באיסוף או במשלוח, עם תפריט חזותי בשפת סימנים.</p>
     <div class="row">
       <a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
@@ -157,10 +157,10 @@ body{text-align:center}
   <p class="k" data-ar="القائمة">התפריט</p>
   <h2 data-ar="ماذا عندنا.">מה אצלנו.</h2>
   <div class="grid">
-    <a class="card rv" href="#cat-cold"><div class="ph"><img src="media/cold.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="20 صنف">20 פריטים</small><h3 data-ar="مشروبات باردة">משקאות קרים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
-    <a class="card rv" href="#cat-hot"><div class="ph"><img src="media/hot.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مشروبات ساخنة">משקאות חמים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
-    <a class="card rv" href="#cat-dessert"><div class="ph"><img src="media/dessert.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="28 صنف">28 פריטים</small><h3 data-ar="حلويات">קינוחים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
-    <a class="card rv" href="#cat-food"><div class="ph"><img src="media/food.jpg" alt="" loading="lazy" onerror="this.remove()"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مأكولات">אוכל</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-cold"><div class="ph"><img alt="" loading="lazy"></div><small data-ar="20 صنف">20 פריטים</small><h3 data-ar="مشروبات باردة">משקאות קרים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-hot"><div class="ph"><img alt="" loading="lazy"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مشروبات ساخنة">משקאות חמים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-dessert"><div class="ph"><img alt="" loading="lazy"></div><small data-ar="28 صنف">28 פריטים</small><h3 data-ar="حلويات">קינוחים</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
+    <a class="card rv" href="#cat-food"><div class="ph"><img alt="" loading="lazy"></div><small data-ar="9 أصناف">9 פריטים</small><h3 data-ar="مأكولات">אוכל</h3><p class="h" data-ar="صور + لغة الإشارة">תמונות + שפת סימנים</p></a>
   </div>
   <a class="btn p" data-go="order" data-ar="اطلب للاستلام أو التوصيل">הזמנה לאיסוף או למשלוח</a>
 </section>
@@ -231,6 +231,7 @@ body{text-align:center}
 
 <script>
 // ===== הגדרות: עדכנו כאן את הקישורים =====
+const MEDIA=''; // תיקיית התמונות והסרטונים. כרגע הקבצים נמצאים ישירות ליד index.html. אם תעבירו אותם לתיקייה, כתבו כאן את שמה, למשל 'media/'
 const CFG={
   order:'#order-form',       // חלון ההזמנה
   scan:'#cat-cold',          // חלון התפריט. את הקישור הזה (עם הכתובת של האתר לפניו) אפשר לשים בקוד ה-QR של השולחן
@@ -241,6 +242,8 @@ const CFG={
 };
 const $=id=>document.getElementById(id),q=s=>[...document.querySelectorAll(s)];
 q('[data-go]').forEach(a=>a.href=CFG[a.dataset.go]);
+q('[data-m]').forEach(e=>e.src=MEDIA+e.dataset.m);
+const hv=$('hv');hv.poster=MEDIA+'hero-poster.jpg';hv.src=MEDIA+'hero.mp4';hv.play().catch(()=>{});
 
 // שפה: עברית / ערבית
 const tr=$('tr');tr.innerHTML+=tr.innerHTML;
@@ -264,69 +267,69 @@ q('.rv').forEach(e=>io.observe(e));
 // עמוד קטגוריה: תמונות + סרטוני שפת סימנים. לכל פריט שורה אחת, שכפלו לפי הצורך
 const MENU={
   cold:{he:'משקאות קרים',ar:'مشروبات باردة',items:[
-    {he:'אייס פסיפלורה',ar:'آيس بسفلورا',vid:'media/1783587301521-71yk1mk2vi-11.mp4',p:10},
-    {he:'בלו',ar:'بلو',vid:'media/1783587277204-d31q0kqkljg-7.mp4',p:7},
-    {he:'רד בול',ar:'ريدبول',vid:'media/1783587262879-9fszh7s2vxo-5.mp4',p:7},
-    {he:'ספרייט',ar:'سبرايت',vid:'media/1783587470904-sy3wkmu4ame-40.mp4',p:7},
-    {he:'סודה',ar:'سودا',vid:'media/1783587257604-c0bltrap76n-4.mp4',p:7},
-    {he:'מיץ תפוזים טרי',ar:'عصير برتقال طازج',vid:'media/1783587290160-zfyl92re5bm-9.mp4',p:10},
-    {he:'מיץ פירות יער ובננה',ar:'عصير توت وموز',vid:'media/1783587500084-769dx4fxac-44.mp4',p:7},
-    {he:'מיץ ענבים',ar:'عصير عنب',vid:'media/1783587283424-2dcpslximi2-8.mp4',p:7},
-    {he:'קפה קר',ar:'قهوة باردة',vid:'media/1783587340707-xnwarsgjdwp-17.mp4',p:15},
-    {he:'אייס קפה',ar:'قهوة مثلجة',vid:'media/1783587308873-elqbtf2j43b-12.mp4',p:15},
-    {he:'קוקטייל',ar:'كوكتيل',vid:'media/1783587363038-gfo7317beu-21.mp4',p:25},
-    {he:'קולה',ar:'كولا',vid:'media/1783587244369-2scpc99ji9d-2.mp4',p:7},
-    {he:'קולה זירו',ar:'كولا زيرو',vid:'media/1783587251388-y4x8aclvke-3.mp4',p:7},
-    {he:'לימונדת מנטה קרה',ar:'ليموناضة بالنعناع المثلج',vid:'media/1783587296451-k1ad7erdyj-10.mp4',p:20},
-    {he:'מים',ar:'ماء',vid:'media/1783587237827-tq3xfwqqcq-1.mp4',p:5},
-    {he:'מוחיטו',ar:'مخيتو',vid:'media/1783587505895-p3db2vkjji-45.mp4',p:20},
-    {he:'מילקשייק',ar:'ميلك شيك',vid:'media/1783587334058-wp3qwm25xc9-16.mp4',p:25},
-    {he:'שייק פירות',ar:'ميلك شيك فواكة',vid:'media/1783587327302-i39936n6j8a-15.mp4',p:25},
-    {he:'XL',ar:'XL',vid:'media/1783587269692-7aw5bvdi8w-6-xl.mp4',p:7}
+    {he:'אייס פסיפלורה',ar:'آيس بسفلورا',vid:'1783587301521-71yk1mk2vi-11.mp4',p:10},
+    {he:'בלו',ar:'بلو',vid:'1783587277204-d31q0kqkljg-7.mp4',p:7},
+    {he:'רד בול',ar:'ريدبول',vid:'1783587262879-9fszh7s2vxo-5.mp4',p:7},
+    {he:'ספרייט',ar:'سبرايت',vid:'1783587470904-sy3wkmu4ame-40.mp4',p:7},
+    {he:'סודה',ar:'سودا',vid:'1783587257604-c0bltrap76n-4.mp4',p:7},
+    {he:'מיץ תפוזים טרי',ar:'عصير برتقال طازج',vid:'1783587290160-zfyl92re5bm-9.mp4',p:10},
+    {he:'מיץ פירות יער ובננה',ar:'عصير توت وموز',vid:'1783587500084-769dx4fxac-44.mp4',p:7},
+    {he:'מיץ ענבים',ar:'عصير عنب',vid:'1783587283424-2dcpslximi2-8.mp4',p:7},
+    {he:'קפה קר',ar:'قهوة باردة',vid:'1783587340707-xnwarsgjdwp-17.mp4',p:15},
+    {he:'אייס קפה',ar:'قهوة مثلجة',vid:'1783587308873-elqbtf2j43b-12.mp4',p:15},
+    {he:'קוקטייל',ar:'كوكتيل',vid:'1783587363038-gfo7317beu-21.mp4',p:25},
+    {he:'קולה',ar:'كولا',vid:'1783587244369-2scpc99ji9d-2.mp4',p:7},
+    {he:'קולה זירו',ar:'كولا زيرو',vid:'1783587251388-y4x8aclvke-3.mp4',p:7},
+    {he:'לימונדת מנטה קרה',ar:'ليموناضة بالنعناع المثلج',vid:'1783587296451-k1ad7erdyj-10.mp4',p:20},
+    {he:'מים',ar:'ماء',vid:'1783587237827-tq3xfwqqcq-1.mp4',p:5},
+    {he:'מוחיטו',ar:'مخيتو',vid:'1783587505895-p3db2vkjji-45.mp4',p:20},
+    {he:'מילקשייק',ar:'ميلك شيك',vid:'1783587334058-wp3qwm25xc9-16.mp4',p:25},
+    {he:'שייק פירות',ar:'ميلك شيك فواكة',vid:'1783587327302-i39936n6j8a-15.mp4',p:25},
+    {he:'XL',ar:'XL',vid:'1783587269692-7aw5bvdi8w-6-xl.mp4',p:7}
   ]},
   hot:{he:'משקאות חמים',ar:'مشروبات ساخنة',items:[
-    {he:'אספרסו',ar:'إسبريسو',vid:'media/1783587357464-djv5e8azx6o-20.mp4',p:7},
-    {he:'סחלב',ar:'سحلب',vid:'media/1783587510204-phawolaumq-46.mp4',p:20},
-    {he:'תה',ar:'شاي',vid:'media/1783587479303-dt40bhfagwh-41.mp4',p:10},
-    {he:'קפה הפוך קטן',ar:'كابتشينو صغير',vid:'media/1783587351563-kgo0sdye9w-19.mp4',p:10},
-    {he:'קפה הפוך גדול',ar:'كابتشينو كبير',vid:'media/1783587345715-ljg3r5biavf-18.mp4',p:15}
+    {he:'אספרסו',ar:'إسبريسو',vid:'1783587357464-djv5e8azx6o-20.mp4',p:7},
+    {he:'סחלב',ar:'سحلب',vid:'1783587510204-phawolaumq-46.mp4',p:20},
+    {he:'תה',ar:'شاي',vid:'1783587479303-dt40bhfagwh-41.mp4',p:10},
+    {he:'קפה הפוך קטן',ar:'كابتشينو صغير',vid:'1783587351563-kgo0sdye9w-19.mp4',p:10},
+    {he:'קפה הפוך גדול',ar:'كابتشينو كبير',vid:'1783587345715-ljg3r5biavf-18.mp4',p:15}
   ]},
   dessert:{he:'קינוחים',ar:'حلويات',items:[
-    {he:'גלידה אמריקאית',ar:'آيس كريم أميركي',vid:'media/1783587321312-3hintil01lv-14.mp4',p:0},
-    {he:'פנקייקים',ar:'بان كيك',vid:'media/1783587442102-1t1b13qbjwu-35.mp4',p:25},
-    {he:'בוואריה',ar:'بفاريا',vid:'media/1783587515582-cj7srrdftbr-47.mp4',p:0},
-    {he:'גלידה',ar:'بوظة',vid:'media/1783587452631-1mdkf6rp1rt-37.mp4',p:10},
-    {he:'טרי שוקולד',ar:'تري شوكولاتة',vid:'media/1783587417584-gcf6n6m49xv-31.mp4',p:15},
-    {he:'עוגת גבינה',ar:'تشيز كيك',vid:'media/1783587406476-vyka3txvygh-29.mp4',p:15},
-    {he:'טירמיסו',ar:'تيراميسو',vid:'media/1783587411975-24ki666x3cw-30.mp4',p:15},
-    {he:'סופלה שוקולד',ar:'سوفليه الشوكولاتة',vid:'media/1783587400727-3idevel8b9j-28.mp4',p:15},
-    {he:'סינבון',ar:'سينابون',vid:'media/1783587464950-vb45hzq55fa-39.mp4',p:25},
-    {he:'כדורי ופל',ar:'كرات الوافل',vid:'media/1783587429174-te1gx646etk-33.mp4',p:10},
-    {he:'קרפ צרפתי',ar:'كريب فرنسي',vid:'media/1783587436363-jggy978wk1-34.mp4',p:20},
-    {he:'עוגה בהתאמה אישית',ar:'كعكة شخصية',vid:'media/1783587395507-qe65edyfh5-27.mp4',p:15},
-    {he:'קונאפה',ar:'كنافة',vid:'media/1783587494699-iuoun1ydfvc-43.mp4',p:15},
-    {he:'לילות ביירות',ar:'ليالي بيروت',vid:'media/1783587488999-9cl3pidn27l-42.mp4',p:0},
-    {he:'מיני פנקייקים',ar:'ميني بان كيك',vid:'media/1783587447313-il9josjpva-36.mp4',p:10},
-    {he:'ופל בלגי',ar:'وافل بلجيكي',vid:'media/1783587423147-05q0vhn8nhdq-32.mp4',p:25}
+    {he:'גלידה אמריקאית',ar:'آيس كريم أميركي',vid:'1783587321312-3hintil01lv-14.mp4',p:0},
+    {he:'פנקייקים',ar:'بان كيك',vid:'1783587442102-1t1b13qbjwu-35.mp4',p:25},
+    {he:'בוואריה',ar:'بفاريا',vid:'1783587515582-cj7srrdftbr-47.mp4',p:0},
+    {he:'גלידה',ar:'بوظة',vid:'1783587452631-1mdkf6rp1rt-37.mp4',p:10},
+    {he:'טרי שוקולד',ar:'تري شوكولاتة',vid:'1783587417584-gcf6n6m49xv-31.mp4',p:15},
+    {he:'עוגת גבינה',ar:'تشيز كيك',vid:'1783587406476-vyka3txvygh-29.mp4',p:15},
+    {he:'טירמיסו',ar:'تيراميسو',vid:'1783587411975-24ki666x3cw-30.mp4',p:15},
+    {he:'סופלה שוקולד',ar:'سوفليه الشوكولاتة',vid:'1783587400727-3idevel8b9j-28.mp4',p:15},
+    {he:'סינבון',ar:'سينابون',vid:'1783587464950-vb45hzq55fa-39.mp4',p:25},
+    {he:'כדורי ופל',ar:'كرات الوافل',vid:'1783587429174-te1gx646etk-33.mp4',p:10},
+    {he:'קרפ צרפתי',ar:'كريب فرنسي',vid:'1783587436363-jggy978wk1-34.mp4',p:20},
+    {he:'עוגה בהתאמה אישית',ar:'كعكة شخصية',vid:'1783587395507-qe65edyfh5-27.mp4',p:15},
+    {he:'קונאפה',ar:'كنافة',vid:'1783587494699-iuoun1ydfvc-43.mp4',p:15},
+    {he:'לילות ביירות',ar:'ليالي بيروت',vid:'1783587488999-9cl3pidn27l-42.mp4',p:0},
+    {he:'מיני פנקייקים',ar:'ميني بان كيك',vid:'1783587447313-il9josjpva-36.mp4',p:10},
+    {he:'ופל בלגי',ar:'وافل بلجيكي',vid:'1783587423147-05q0vhn8nhdq-32.mp4',p:25}
   ]},
   food:{he:'אוכל',ar:'مأكولات',items:[
-    {he:'אננס פרוס',ar:'أناناس مقطع',vid:'media/1783587390189-dva9qvt1sls-26.mp4',p:15},
-    {he:'אבטיח פרוס',ar:'بطيخ مقطع',vid:'media/1783587459991-ljc5ioop4s-38.mp4',p:10},
-    {he:'סלט ירקות',ar:'سلطة خضار',vid:'media/1783587366706-6sa0l8s8glj-22.mp4',p:20},
-    {he:'סלט פירות',ar:'سلطة فواكة',vid:'media/1783587379010-c1w98x3p16b-24.mp4',p:15},
-    {he:'כריך בריא',ar:'سندويش صحي',vid:'media/1783587373872-ujzlb6xyeut-23.mp4',p:15},
-    {he:'פרי אננס',ar:'فاكهة الأناناس',vid:'media/1783587384709-43zwy9gekev-25.mp4',p:15},
-    {he:'יוגורט',ar:'يوجورت',vid:'media/1783587314995-qdhb7rslvyb-13.mp4',p:25}
+    {he:'אננס פרוס',ar:'أناناس مقطع',vid:'1783587390189-dva9qvt1sls-26.mp4',p:15},
+    {he:'אבטיח פרוס',ar:'بطيخ مقطع',vid:'1783587459991-ljc5ioop4s-38.mp4',p:10},
+    {he:'סלט ירקות',ar:'سلطة خضار',vid:'1783587366706-6sa0l8s8glj-22.mp4',p:20},
+    {he:'סלט פירות',ar:'سلطة فواكة',vid:'1783587379010-c1w98x3p16b-24.mp4',p:15},
+    {he:'כריך בריא',ar:'سندويش صحي',vid:'1783587373872-ujzlb6xyeut-23.mp4',p:15},
+    {he:'פרי אננס',ar:'فاكهة الأناناس',vid:'1783587384709-43zwy9gekev-25.mp4',p:15},
+    {he:'יוגורט',ar:'يوجورت',vid:'1783587314995-qdhb7rslvyb-13.mp4',p:25}
   ]}
 };
 // ===== סל והזמנה =====
 const ALL=[],BY={},cart={};
-for(const c in MENU)MENU[c].items.forEach(i=>{i.id=i.vid.slice(6,-4);i.c=c;ALL.push(i);BY[i.id]=i});
+for(const c in MENU)MENU[c].items.forEach(i=>{i.id=i.vid.slice(0,-4);i.c=c;ALL.push(i);BY[i.id]=i});
 // כרטיסי הקטגוריות בתפריט: מספר פריטים אמיתי ותמונת הפריט הראשון בקטגוריה
 q('a.card[href^="#cat-"]').forEach(a=>{
   const m=MENU[a.getAttribute('href').slice(5)],n=m.items.length,sm=a.querySelector('small'),im=a.querySelector('img');
   sm.textContent=n+' פריטים';sm.dataset.ar=n>10||n===1?n+' صنف':n+' أصناف';
-  if(n&&im){im.dataset.b='media/'+m.items[0].id;im.dataset.n=1;im.setAttribute('onerror','ie(this)');im.src=im.dataset.b+'.png'}
+  if(n&&im){im.dataset.b=MEDIA+m.items[0].id;im.dataset.n=1;im.setAttribute('onerror','ie(this)');im.src=im.dataset.b+'.png'}
 });
 const nm=i=>document.documentElement.lang==='ar'?i.ar:i.he;
 const cnt=()=>Object.values(cart).reduce((a,b)=>a+b,0);
@@ -370,7 +373,7 @@ function route(){
   $('mp').hidden=!k;$('om').hidden=!oo;document.body.style.overflow=k||oo?'hidden':'';
   if(k){
     $('tb').innerHTML=Object.keys(MENU).map(c=>`<a class="chip${c===key?' on':''}" href="#cat-${c}">${ar?MENU[c].ar:MENU[c].he}</a>`).join('');
-    $('mi').innerHTML=k.items.length?k.items.map(i=>`<article class="it"><h3>${nm(i)} <em>${i.p?i.p+' ₪':''}</em></h3><div class="ph"><img src="media/${i.id}.png" data-b="media/${i.id}" data-n="1" alt="" onerror="ie(this)"></div><div class="ph"><video src="${i.vid}" controls playsinline preload="none"></video></div><div class="qty" data-id="${i.id}"></div></article>`).join(''):`<p class="k">${ar?'ستتم إضافة الأصناف قريبًا.':'הפריטים יתווספו בקרוב.'}</p>`;
+    $('mi').innerHTML=k.items.length?k.items.map(i=>`<article class="it"><h3>${nm(i)} <em>${i.p?i.p+' ₪':''}</em></h3><div class="ph"><img src="${MEDIA}${i.id}.png" data-b="${MEDIA}${i.id}" data-n="1" alt="" onerror="ie(this)"></div><div class="ph"><video src="${MEDIA}${i.vid}" controls playsinline preload="none"></video></div><div class="qty" data-id="${i.id}"></div></article>`).join(''):`<p class="k">${ar?'ستتم إضافة الأصناف قريبًا.':'הפריטים יתווספו בקרוב.'}</p>`;
   }
   if(oo)renderOL();
   upd();
